@@ -1,0 +1,9 @@
+model_provider = "nftai"
+model = "gpt-6.2-sol"
+
+[model_providers.nftai]
+name = "NFTAI"
+base_url = "https://api.nftai.fun/v1"
+env_key = "NFTAI_API_KEY"
+wire_api = "responses"
+requires_openai_auth = false
