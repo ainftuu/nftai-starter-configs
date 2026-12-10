@@ -1,0 +1,19 @@
+# Secrets & local configs
+.env
+.env.local
+.env.*.local
+*.local.json
+*.local.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Diagnostics / temp files
+doctor-report*.txt
+*.bak
+.DS_Store
+Thumbs.db
